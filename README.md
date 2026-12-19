@@ -55,6 +55,8 @@ Or straight from the repo, without the catalog: `hermes plugins install ousiares
 
 This kit measures. To make the readings matter in conversation, install **[The Return Line](https://github.com/ousiaresearch/return-line)**, which appends the state file and relevant history to the live turn without touching the system prompt.
 
+For scoped recall with receipts rather than current-state readings, see [the memory, state, and conversation guide](https://github.com/ousiaresearch/aletheia#memory-state-and-conversation).
+
 ## The Ousia framing, kept short
 
 Ousia Research builds agents that run for a long time rather than for one conversation. The discipline here is *receive, calibrate, repair, return*: read before deciding, keep an honest record, fix what drifted, and leave the work usable by whoever comes next. This kit is the receive-and-calibrate half, as software.
